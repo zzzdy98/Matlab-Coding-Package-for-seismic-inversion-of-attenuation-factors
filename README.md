@@ -39,4 +39,4 @@ The following steps can be followed to reproduce the inversion results:
 For questions or further information, please contact:
 
 - Danyu Zhao
-- zhaody23@mails.jlu.edu.cn
+- zhaodanyu@jlu.edu.cn
